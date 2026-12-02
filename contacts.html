@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacts | Kurt Magarde</title>
+     <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <nav class="navbar">
+<a href="index.html" class="home_link">
+        <i class="fa-solid fa-house"></i>
+        <span>Home</span> 
+</a>
+<a href="aboutme.html" class="aboutme_link">
+        <i class="fa-solid fa-user"></i>
+        <span>About Me</span>
+</a>
+<a href="projects.html" class="projects_link">
+        <i class="fa-solid fa-folder"></i>
+        <span>Projects</span>
+</a>
+<a href="contacts.html" class="contacts_link">
+        <i class="fa-solid fa-envelope"></i>
+        <span>Contacts</span>
+</a>
+    </nav>
+
+<main class="contacts">
+    <div class="contacts_info">
+        <h1>Let's Work Together!</h1>
+         <p> I am open to projects and collaboration. You can expect a reply within two days.</p>
+        <p>If you would like to get in touch with me, please feel free to reach out through the following contact information:</p>
+        
+        <ul class="contacts_list">
+            <li>
+                <i class="fa-solid fa-envelope"></i>
+                <span class="label">Email:</span>
+                <a href="mailto:kmagarde1808@gmail.com">kmagarde1808@gmail.com</a>
+            </li>
+            <li>
+                <i class="fa-solid fa-phone"></i>
+                <span class="label">Phone:</span>
+                <a href="tel:+639997749926">(63) 999-774-9926</a>
+            </li>
+            <li>
+                <i class="fa-brands fa-facebook"></i>
+                <span class="label">Facebook:</span>
+                <a href="https://www.facebook.com/kortii.sol/" target="_blank">Kurt Magarde</a>
+            </li>
+            <li>
+                <i class="fa-solid fa-map-marker-alt"></i>
+                <span class="label">Location:</span>
+                <a href="https://www.google.com/maps/place/baguio+city" target="_blank">Baguio City, Philippines</a>
+            </li>
+        </ul>
+    </div>
+
+    <form class="contacts_form" action="https://formspree.io/f/mgakbbjj" method="POST">
+        <h2>Contact Me</h2>
+        <label for="name">Name:</label>
+        <input type="text" id="name" name="Name:" required>
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="Reply To:" required>
+
+        <label for="message">Message:</label>
+        <textarea id="message" name="Message:" rows="5" required></textarea>
+
+        <button type="submit" class="button">Send Message</button>
+    </form>
+
+</main>
+
+<script>
+    document.addEventListener("mousemove", (event) => {
+      document.documentElement.style.setProperty("--mouse-x", event.clientX + "px");
+      document.documentElement.style.setProperty("--mouse-y", event.clientY + "px");
+    });
+  </script>
+</body>
+</html>
