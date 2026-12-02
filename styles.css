@@ -403,7 +403,7 @@ h2 {
   background: #000;
 }
 
-.popu_info {
+.popup_info {
   flex: 1;
   padding-top: 50px;
 }
@@ -529,7 +529,7 @@ h2 {
 
 
 .contacts_form {
-  width: 800px;
+  width: 900px;
   flex-shrink: 0;
   display: flex;
   flex-direction: column;
